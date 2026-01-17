@@ -7,7 +7,7 @@ import { api } from './services/api';
 import type { Lyric, Song } from './types';
 import './App.css';
 
-function App() {
+function LyricsLabApp() {
   const [searchResults, setSearchResults] = useState<Song[]>([]);
   const [suggestions, setSuggestions] = useState<{ message: string; list: string[] } | null>(null);
   const [lyrics, setLyrics] = useState<Lyric[]>([]);
@@ -210,4 +210,4 @@ function App() {
   );
 }
 
-export default App;
+export default LyricsLabApp;

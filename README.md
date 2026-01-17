@@ -1,4 +1,4 @@
-# 🎵 Lyrics Translator
+# 🎵 LyricsLab
 
 Application web complète permettant de rechercher des paroles de chansons, sélectionner parmi plusieurs résultats, et obtenir leur traduction en français avec explication contextuelle générée par IA.
 
