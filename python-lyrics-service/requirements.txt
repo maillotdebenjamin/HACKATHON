@@ -1,0 +1,19 @@
+# Dépendances du microservice Python Lyrics
+
+# Framework web asynchrone pour créer des APIs REST
+fastapi==0.115.5
+
+# Serveur ASGI pour exécuter FastAPI
+uvicorn[standard]==0.32.1
+
+# Librairie Python pour l'API Musixmatch
+musicxmatch_api==1.0.7
+
+# Client HTTP (utilisé par musicxmatch_api)
+requests==2.32.3
+
+# Gestion des variables d'environnement
+python-dotenv==1.0.1
+
+# Validation des données (dépendance de FastAPI)
+pydantic==2.10.4
